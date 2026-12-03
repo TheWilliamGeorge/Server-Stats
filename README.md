@@ -20,6 +20,8 @@ Currently, the client code renders a simulation of the ePaper screen in the term
 
 I have also 3D modelled a basic enclosure which will be 3D printed at a later date. The tolerances and exact dimensions will be updated once I have the hardware.
 
+The pi plugs directly into the female headers on the display. The buttons will simply be connected to the pico via some small wires.
+
 ## Images
 **The ePaper display:**
 ![ePaper display](image.png)
