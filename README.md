@@ -9,7 +9,7 @@
 *ONCE I'VE BUILT IT, AN IMAGE WILL GO HERE*
 
 ## What is this?
-This is a small display unit that will show statistics about my Raspberry Pi and Oracle Cloud servers. It will run off USB-C, and refresh about every 5 minutes or so, using WiFi to fetch data.
+This is a small display unit that will show statistics about my Raspberry Pi and Oracle Cloud servers. It will run off USB Micro, and refresh about every 5 minutes or so, using WiFi to fetch data.
 
 ## How it works
 The project will use a Raspberry Pi Pico running MicroPython code, connected to a ePaper display designed for a Raspberry Pi Pico. 
@@ -28,3 +28,5 @@ The pi plugs directly into the female headers on the display. The buttons will s
 
 **The enclosure:**
 ![alt text](image-1.png)
+
+**Wiring diagram:**
