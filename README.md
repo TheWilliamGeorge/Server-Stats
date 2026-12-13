@@ -3,6 +3,7 @@
 - BOM: [BOM.md](BOM.md) or [BOM.csv](BOM.csv)
 - Journal: [JOURNAL.md](JOURNAL.md)
 - 3D Model Files: See Enclosure.step/.stl/.x_t
+- Full Assembly: [assembly](assembly)
 - Code: [code](code)
 - Enclosure Link: [Onshape](https://cad.onshape.com/documents/0e2e98401547229f6d8b7911/w/038e0544fdd15a68a593150d/e/4c07c3c454585c77361754f1?renderMode=0&uiState=6ae70b505a10138744b5f000)
 - Full CAD Assembly Link: [Onshape](https://cad.onshape.com/documents/0e2e98401547229f6d8b7911/w/038e0544fdd15a68a593150d/e/f4c5db85a23541df97da49fe?renderMode=0&uiState=6b1e71b13043e81037e396b2)
