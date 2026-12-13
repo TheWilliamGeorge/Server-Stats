@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/kh4hx1q09fhfmp1jhr2vo8z8)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> This is a small display unit that will show statistics about my Raspberry Pi and Oracle Cloud servers. It will run off USB-C, and refresh about every 5 minutes or so, using WiFi to fetch data. Onshape: https://cad.onshape.com/documents/0e2e98401547229f6d8b7911/w/038e0544fdd15a68a593150d/e/4c07c3c454585c77361754f1?renderMode=0&uiState=6ae70b505a10138744b5f000
+> This is a small display unit that will show statistics about my Raspberry Pi and Oracle Cloud servers. It will run off USB-C, and refresh about every 5 minutes or so, using WiFi to fetch data. Onshape model: https://cad.onshape.com/documents/0e2e98401547229f6d8b7911/w/038e0544fdd15a68a593150d/e/4c07c3c454585c77361754f1?renderMode=0&uiState=6ae70b505a10138744b5f000 Full assembly: https://cad.onshape.com/documents/0e2e98401547229f6d8b7911/w/038e0544fdd15a68a593150d/e/f4c5db85a23541df97da49fe?renderMode=0&uiState=6b1e71b13043e81037e396b2
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
