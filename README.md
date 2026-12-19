@@ -39,4 +39,4 @@ The pi plugs directly into the female headers on the display. The buttons will s
 
 
 **Wiring diagram:**
-<img width="939" height="547" alt="image" src="https://github.com/user-attachments/assets/0423e3fe-9d68-4b19-bf1c-8720d4ce9801" />
+![alt text](image-2.png)
